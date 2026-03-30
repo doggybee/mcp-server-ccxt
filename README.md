@@ -17,6 +17,10 @@ High-performance cryptocurrency exchange integration using MCP (Model Context Pr
 - 📊 **Fast & Reliable**: Optimized caching and rate limiting
 - 🌐 **MCP Standard**: Compatible with LLMs like Claude and GPT via MCP
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/doggybee-mcp-server-ccxt).
+
 ## CCXT MCP Server Integration Architecture
 
 ![CCXT MCP Server Integration Architecture](docs/images/mcp-integration.svg)

@@ -5,7 +5,7 @@
 ![Version](https://img.shields.io/badge/version-1.2.1-blue.svg)
 [![MCP Standard](https://img.shields.io/badge/MCP-Standard-green.svg)](https://www.modelcontextprotocol.org/)
 [![CCXT](https://img.shields.io/badge/CCXT-4.0.0-orange.svg)](https://github.com/ccxt/ccxt)
-[![smithery badge](https://smithery.ai/badge/@doggybee/mcp-server-ccxt)](https://smithery.ai/server/@doggybee/mcp-server-ccxt)
+[![LightNow](https://lightnow.ai/badge/io.github.doggybee/mcp-server-ccxt)](https://lightnow.ai/servers/io.github.doggybee/mcp-server-ccxt)
 
 High-performance cryptocurrency exchange integration using MCP (Model Context Protocol) and CCXT.
 
